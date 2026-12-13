@@ -71,30 +71,44 @@ Adding Liberty Files (slow.lib, fast.lib) under “Library Sets
 • add slow.lib with a label Slow or any identifier of your own.
 
 ### Fig.1 Add slow Library set
+<img width="942" height="602" alt="image" src="https://github.com/user-attachments/assets/96d47fa8-c98a-4704-ac58-19c82afb9ac3" />
+
 
 • add fast.lib with a label Fast or any identifier of your own.
 
 ### Fig.2 Add fast Library set
+<img width="942" height="602" alt="image" src="https://github.com/user-attachments/assets/108c2290-bb39-48d6-8313-a95d2bfd4ae7" />
+
 
 • Adding RC Corners can also be done in a similar process. The temperature value can be found under the corresponding liberty file. Also, cap table and RC Tech files can be added from Foundry where available.
 
 ### Fig.3 Add RC corner
+<img width="582" height="475" alt="image" src="https://github.com/user-attachments/assets/c891747e-ad8b-4ec0-996b-47cbf30226f7" />
+
 
 • Delay Corners are formed by combining Library Sets with RC Corners.
 
 ### Fig.4 Add Delay corner Max_delay & Min_delay
+<img width="651" height="696" alt="image" src="https://github.com/user-attachments/assets/2bbb9b6c-1a0d-4782-95a2-ec0505520326" />
+
 
 • Similarly, SDC can be read under the MMMC Object of “Constraints”.
 
 ### Fig.5 SDC Constraint file
+<img width="651" height="696" alt="image" src="https://github.com/user-attachments/assets/a1537639-480a-42ba-80c5-ee5a69d8a655" />
+
 
 • Analysis Views are formed from combinations of SDC and Delay Corner.
 
 ### Fig.6 Add Analysis View Worstcase & Bestcase
+<img width="362" height="187" alt="image" src="https://github.com/user-attachments/assets/12f6983e-215a-49bf-a00c-733bf90f33c2" />
+
 
 • Once “Best” and “Worst” Analysis views are created, assign them to Setup and Hold.
 
 ### Fig.7 Add Setup Analysis View & Hold Analysis View
+<img width="829" height="504" alt="image" src="https://github.com/user-attachments/assets/a6f294f4-900b-4717-8343-d060dd6238d4" />
+
 
 • Once all the process is done, Click on “Save&Close” and save the script generated with any name of your choice. 
 
@@ -109,6 +123,8 @@ In the Import Design window click the save option to save the Default.globals fi
 • A rectangular or square box appears in your GUI if and only if all the inputs are read properly.
 
 ### Fig.8 Core area
+<img width="1724" height="912" alt="image" src="https://github.com/user-attachments/assets/a523850a-37e5-4aec-94d4-fff8cccf9445" />
+
 • The internal area of the box is called “Core Area”. 
 
 • The horizontal lines running along the width of Core are “Standard Cell Rows”. Every alternate of them are marked indicating alternate VDD and VSS rows. 
@@ -173,8 +189,12 @@ Moreover, the cells that would be placed inside the core area are expected to ha
 • To perform Special Route, Select Route → Special Route → Add Nets → OK. 
 
 • After the Special Route is complete, all the Standard Cell Rows turn to the Color coded for Metal 1 
+<img width="1721" height="914" alt="image" src="https://github.com/user-attachments/assets/f66cb936-153b-4c1b-905c-d8e5423ce315" />
+
 
 ### Fig. 10 Power plan 
+<img width="1721" height="914" alt="image" src="https://github.com/user-attachments/assets/64af4640-90a2-4d2e-bf3d-b659ba4625d4" />
+
 
 The complete Power Planning process makes sure Every Standard Cell receives enough power to operate smoothly.
 
@@ -187,6 +207,8 @@ The complete Power Planning process makes sure Every Standard Cell receives enou
 • All the Standard Cells and Pins are placed as per the communication between them, i.e., Two communicating Cells are placed as close as possible so that shorter Net lengths can be used for connections as Shorter Net Lengths enable Better Timing Results.
 
 ### Fig. 11 Placement of standard Cells 
+<img width="1720" height="914" alt="image" src="https://github.com/user-attachments/assets/14742f39-17a7-41b8-a1b2-69c5abf3420a" />
+
 
 • You can toggle the Layer Visibility from the list on the Right. The List of Layers available are shown on the right under “Layer” tab with colour coding.
 
