@@ -123,7 +123,8 @@ In the Import Design window click the save option to save the Default.globals fi
 • A rectangular or square box appears in your GUI if and only if all the inputs are read properly.
 
 ### Fig.8 Core area
-<img width="1724" height="912" alt="image" src="https://github.com/user-attachments/assets/a523850a-37e5-4aec-94d4-fff8cccf9445" />
+<img width="1724" height="912" alt="image" src="https://github.com/user-attachments/assets/9fe8d849-2ddb-48d6-ae75-90147faaf8b3" />
+
 
 • The internal area of the box is called “Core Area”. 
 
@@ -189,11 +190,13 @@ Moreover, the cells that would be placed inside the core area are expected to ha
 • To perform Special Route, Select Route → Special Route → Add Nets → OK. 
 
 • After the Special Route is complete, all the Standard Cell Rows turn to the Color coded for Metal 1 
-<img width="1721" height="914" alt="image" src="https://github.com/user-attachments/assets/f66cb936-153b-4c1b-905c-d8e5423ce315" />
+<img width="1721" height="914" alt="image" src="https://github.com/user-attachments/assets/aa7f2598-7928-4270-9ef4-27c198371228" />
+
 
 
 ### Fig. 10 Power plan 
-<img width="1721" height="914" alt="image" src="https://github.com/user-attachments/assets/64af4640-90a2-4d2e-bf3d-b659ba4625d4" />
+<img width="1721" height="914" alt="image" src="https://github.com/user-attachments/assets/beda92a5-c452-4423-8c7b-1ee2c3ffb602" />
+
 
 
 The complete Power Planning process makes sure Every Standard Cell receives enough power to operate smoothly.
@@ -207,7 +210,8 @@ The complete Power Planning process makes sure Every Standard Cell receives enou
 • All the Standard Cells and Pins are placed as per the communication between them, i.e., Two communicating Cells are placed as close as possible so that shorter Net lengths can be used for connections as Shorter Net Lengths enable Better Timing Results.
 
 ### Fig. 11 Placement of standard Cells 
-<img width="1720" height="914" alt="image" src="https://github.com/user-attachments/assets/14742f39-17a7-41b8-a1b2-69c5abf3420a" />
+<img width="1720" height="914" alt="image" src="https://github.com/user-attachments/assets/d05e9740-a088-45a7-98c0-dd8c7bdc7c14" />
+
 
 
 • You can toggle the Layer Visibility from the list on the Right. The List of Layers available are shown on the right under “Layer” tab with colour coding.
